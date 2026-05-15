@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Sheet Prompts"
+  short_description: "Create consistent character reference sheet prompts"
+  default_prompt: "Use $character-sheet-prompts to create a production-ready character reference sheet prompt from this character idea."
